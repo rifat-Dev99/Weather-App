@@ -46,4 +46,4 @@ weather-app/
 
 ## 👨‍💻 Author
 
-Developed by **Rifst**
+Developed by **Rifat**
